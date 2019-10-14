@@ -11,7 +11,7 @@ You will create a new account at [https://issues.sonatype.org/](https://issues.s
 The process involves the following:
 1. Get a Sonatype account (see above).
 2. Install GnuPG which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
-2. Clone this repository, make necessary code changes in this project and test.
+2. Clone this repository, make necessary code changes in this project and test with `mvn clean install`. Add new unit tests as needed.
 3. Update the /ibm-cloud-spring-boot-service-bind/pom.xml file by increasing the `<version>` tag value. Use a standard Major.Minor.Patch scheme and change the specific version appropriately.
 4. Push your changes to the master branch.
 5. Execute `mvn clean deploy` to push your changes to the Sonatype repository for staging.
