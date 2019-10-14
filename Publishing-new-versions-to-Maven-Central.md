@@ -13,7 +13,7 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 ## Sonatype
 1. Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.org/). **Important:** Make sure to use your work ibm.com email address. You will use those same credentials to publish the artifact at [https://oss.sonatype.org/](https://oss.sonatype.org/).
 1. Create a ticket to get access to the IBM Cloud Spring Bind OSSRH repository at https://issues.sonatype.org/secure/CreateIssue!default.jspa. Change the issue type to Task, write a summary like `Need access to ibm-cloud-spring-boot-service-bind` and note the current repository owner is Paul Bennett.
-1. Visit https://oss.sonatype.org/#profile;User%20Token and click on Access User Token. Note the user token values which will be needed later.
+1. Visit https://oss.sonatype.org/, click on your user ID at the top right, and click Profile. In the drop-down menu select User Token and click on Access User Token. Note the user token values which will be needed later.
 
 ## GnuPG (GPG)
 1. Install GnuPG which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
