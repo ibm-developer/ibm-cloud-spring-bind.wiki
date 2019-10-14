@@ -1,4 +1,4 @@
-# Publishing IBM Cloud Spring Bind
+# How to Publish
 
 ## Overview
 The IBM Cloud Spring Bind Maven artifact is published via Sonatype. Read through this page and watch the linked videos on it to become familiar with the process of becoming a producer on Sonatype:
