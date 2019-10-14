@@ -15,7 +15,7 @@ Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.o
 
 ## GnuPG (GPG)
 1. Install GnuPG which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
-1. Follow this page to get it set up to sign the jar: https://central.sonatype.org/pages/working-with-pgp-signatures.html. Make sure you follow the sections to generate a key and distribute your public key. **Important:** Make sure you write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
+1. Follow this page to get it set up to sign the jar: https://central.sonatype.org/pages/working-with-pgp-signatures.html. Make sure you follow the sections to generate a key and distribute your public key. **Important:** Remember or write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
 1. In your terminal, execute `export GPG_TTY=$(tty)` to fix a known issue encountered when signing the jar.
 1. Execute `mvn verify -Dgpg.passphrase=<your_gpg_passphrase>` using the passphrase used with the `gpg --gen-key` command. If it succeeds, you are all set.
 
