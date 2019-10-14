@@ -43,12 +43,8 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 
 
 ## References
-Sonatype OSSRH Producer's Guide: https://central.sonatype.org/pages/producers.html
-
-OSSRH Guide: https://central.sonatype.org/pages/ossrh-guide.html
-
-Apache Maven deployments in OSSRH: https://central.sonatype.org/pages/apache-maven.html
-
-Releasing a new deployment in OSSRH: https://central.sonatype.org/pages/releasing-the-deployment.html
-
-OSSRH sample: https://github.com/simpligility/ossrh-demo
+* Sonatype OSSRH Producer's Guide: https://central.sonatype.org/pages/producers.html
+* OSSRH Guide: https://central.sonatype.org/pages/ossrh-guide.html
+* Apache Maven deployments in OSSRH: https://central.sonatype.org/pages/apache-maven.html
+* Releasing a new deployment in OSSRH: https://central.sonatype.org/pages/releasing-the-deployment.html
+* OSSRH sample: https://github.com/simpligility/ossrh-demo
