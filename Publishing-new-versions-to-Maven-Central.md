@@ -21,7 +21,7 @@ Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.o
 
 # Steps
 1. Make sure you've followed the prerequisites (see above).
-1. Clone the ibm-cloud-spring-bind code repository, make necessary code changes, and test with `mvn clean install`. Add new unit tests as needed.
+1. Make necessary code changes in your local ibm-cloud-spring-bind code repository and test with `mvn clean install`. Add new unit tests as needed.
 1. Update the `pom.xml` file by increasing the `<version>` tag value. Use a standard Major.Minor.Patch scheme and change the specific version appropriately. Also add yourself to the `<developers>` section if you are not already there.
 1. Push your changes to the master branch.
 1. Execute `mvn clean deploy -Darguments=-Dgpg.passphrase=<your_gpg_passphrase>` to push your changes to the Sonatype repository for staging.
