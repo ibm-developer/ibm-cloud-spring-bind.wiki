@@ -12,7 +12,7 @@ The IBM Cloud Spring Bind Maven artifact is published via Sonatype. Read through
 
 ## Steps
 1. Make sure you've followed the prerequisites (see above).
-2. Clone this repository, make necessary code changes in this project and test with `mvn clean install`. Add new unit tests as needed.
+2. Clone the ibm-cloud-spring-bind code repository, make necessary code changes, and test with `mvn clean install`. Add new unit tests as needed.
 3. Update the `pom.xml` file by increasing the `<version>` tag value. Use a standard Major.Minor.Patch scheme and change the specific version appropriately.
 4. Push your changes to the master branch.
 5. Execute `mvn clean deploy` to push your changes to the Sonatype repository for staging.
