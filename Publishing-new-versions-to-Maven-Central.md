@@ -11,11 +11,20 @@ The IBM Cloud Spring Bind Maven artifact is published via Sonatype. Read through
 Clone the ibm-cloud-spring-bind code repository into a local directory.
 
 ## Sonatype
-Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.org/). **Important:** Make sure to use your work ibm.com email address. You will use those same credentials to publish the artifact at [https://oss.sonatype.org/](https://oss.sonatype.org/).
+1. Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.org/). **Important:** Make sure to use your work ibm.com email address. You will use those same credentials to publish the artifact at [https://oss.sonatype.org/](https://oss.sonatype.org/).
+1. Visit https://oss.sonatype.org/#profile;User%20Token and click on Access User Token. Note the user token values which will be needed later.
 
 ## GnuPG (GPG)
 1. Install GnuPG which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
 1. Follow this page to get it set up to sign the jar: https://central.sonatype.org/pages/working-with-pgp-signatures.html. Make sure you follow the sections to generate a key and distribute your public key. **Important:** Remember or write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
+1. Modify the `~/.m2/settings.xml` file. If you don't have this file, go ahead and run `mvn clean install` on the IBM Cloud Spring Bind project to generate it. Add the following to the `<servers>` section, replacing with your Sonatype OSSRH user token values:
+    ```
+    <server>
+      <id>ossrh</id>
+      <username>your_email@us.ibm.com</username>
+      <password>your_ossrh_user_token:value</password>
+    </server>
+    ```
 1. In your terminal, execute `export GPG_TTY=$(tty)` to fix a known issue encountered when signing the jar.
 1. Execute `mvn verify -Dgpg.passphrase=<your_gpg_passphrase>` using the passphrase used with the `gpg --gen-key` command. If it succeeds, you are all set.
 
