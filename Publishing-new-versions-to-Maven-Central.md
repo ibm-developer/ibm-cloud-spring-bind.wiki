@@ -1,5 +1,7 @@
 # How to Publish
 
+**Important:** Please keep this document up-to-date as you work with it and find any gaps or new information!
+
 ## Overview
 The IBM Cloud Spring Bind Maven artifact is published via Sonatype. Read through this page and watch the linked videos on it to become familiar with the process of becoming a producer on Sonatype:
 
@@ -35,5 +37,18 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 1. Update the `pom.xml` file by increasing the `<version>` tag value. Use a standard Major.Minor.Patch scheme and change the specific version appropriately. Also add yourself to the `<developers>` section if you are not already there.
 1. Push your changes to the master branch.
 1. Execute `mvn clean deploy -Darguments=-Dgpg.passphrase=<your_gpg_passphrase>` to push your changes to the Sonatype repository for staging. If you get 401 errors, check to see if the JIRA ticket you created earlier requesting access has been resolved. You cannot upload until that ticket is resolved.
-1. Check that the artifact has been deployed to staging by visiting https://oss.sonatype.org/ and navigating to Staging Repositories on the left. Search for the `com.ibm.cloud` group ID and the `ibm-cloud-spring-boot-service-bind` artifact ID. You can also check by visiting https://oss.sonatype.org/service/local/staging/deploy/maven2/com/ibm/cloud/ibm-cloud-spring-boot-service-bind/ in the browser.
-1. Check that all the required artifacts are present. If they are, we can publish this as a new release by closing this repository. Click the Close button at the top. Refresh the page to check the progress. Click on the Activity tab to see progress and failures, if any.
+1. Check that the artifact has been deployed to staging by visiting https://oss.sonatype.org/ and navigating to Staging Repositories on the left. Search for the `com.ibm.cloud` group ID and select the newly created repository.
+1. Check that all the required artifacts are present (project, javadoc, and source jars as well as associated checksum files). If they are, we can publish this as a new release by closing this repository. Click the Close button at the top. Refresh the page to check the progress. Click on the Activity tab in the bottom area (next to Summary) to see progress and failures, if any.
+2. If all the checks passed under Activity, click on the Release button at the top and then click on Confirm in the dialog box.
+
+
+## References
+Sonatype OSSRH Producer's Guide: https://central.sonatype.org/pages/producers.html
+
+OSSRH Guide: https://central.sonatype.org/pages/ossrh-guide.html
+
+Apache Maven deployments in OSSRH: https://central.sonatype.org/pages/apache-maven.html
+
+Releasing a new deployment in OSSRH: https://central.sonatype.org/pages/releasing-the-deployment.html
+
+OSSRH sample: https://github.com/simpligility/ossrh-demo
