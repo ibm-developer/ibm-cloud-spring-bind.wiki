@@ -9,4 +9,8 @@ You will create a new account at [https://issues.sonatype.org/](https://issues.s
 
 ## Steps
 The process involves the following:
-1. Getting a Sonatype account
+1. Get a Sonatype account (see above).
+2. Clone this repository, make necessary code changes in this project and test.
+3. Update the /ibm-cloud-spring-boot-service-bind/pom.xml file by increasing the `<version>` tag value. Use a standard Major.Minor.Patch scheme and change the specific version appropriately.
+4. Push your changes to the master branch.
+5. Execute `mvn clean deploy` to push your changes to the Sonatype repository for staging.
