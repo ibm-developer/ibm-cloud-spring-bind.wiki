@@ -40,7 +40,7 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 1. Execute `mvn clean deploy -Darguments=-Dgpg.passphrase=<your_gpg_passphrase>` to push your changes to the Sonatype repository for staging. If you get 401 errors, check to see if the JIRA ticket you created earlier requesting access has been resolved. You cannot upload until that ticket is resolved.
 1. Check that the artifact has been deployed to staging by visiting https://oss.sonatype.org/ and navigating to Staging Repositories on the left. Search for the `com.ibm.cloud` group ID and select the newly created repository.
 1. Check that all the required artifacts are present (project, javadoc, and source jars as well as associated checksum files). If they are, we can publish this as a new release by closing this repository. Click the Close button at the top. Refresh the page to check the progress. Click on the Activity tab in the bottom area (next to Summary) to see progress and failures, if any.
-2. If all the checks passed under Activity, click on the Release button at the top and then click on Confirm in the dialog box.
+2. If all the checks passed under Activity, click on the Release button at the top and then click on Confirm in the dialog box. The release artifact should be available momentarily.
 
 
 ## References
