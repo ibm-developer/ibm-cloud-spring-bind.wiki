@@ -30,8 +30,8 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
     ```
     <server>
       <id>ossrh</id>
-      <username>your_email@us.ibm.com</username>
-      <password>your_ossrh_user_token:value</password>
+      <username>tokenValueBeforeColon</username>
+      <password>tokenValueAfterColon</password>
     </server>
     ```
 1. In your terminal, execute `export GPG_TTY=$(tty)` to fix a known issue encountered when signing the jar.
