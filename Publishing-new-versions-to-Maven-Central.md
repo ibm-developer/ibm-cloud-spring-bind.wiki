@@ -20,7 +20,12 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 
 ## GnuPG (GPG)
 1. Install the command-line GPG tool which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
-1. Follow this page to get it set up to sign the jar: https://central.sonatype.org/pages/working-with-pgp-signatures.html. Make sure you follow the sections to generate a key and distribute your public key. If you have trouble sending the key to a server, you can follow [this solution](https://stackoverflow.com/a/73695966/5942829). **Important:** Remember or write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
+1. Follow this page to get it set up to sign the jar: https://central.sonatype.org/pages/working-with-pgp-signatures.html.
+> Make sure you follow the sections to generate a key and distribute your public key.
+
+> If you have trouble sending the key to a server, you can follow [this solution](https://stackoverflow.com/a/73695966/5942829).
+
+> **Important:** Remember or write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
 1. Modify the `~/.m2/settings.xml` file. If you don't have this file, go ahead and run `mvn clean install` on the IBM Cloud Spring Bind project to generate it. Add the following to the `<servers>` section, replacing with your Sonatype OSSRH user token values:
     ```
     <server>
