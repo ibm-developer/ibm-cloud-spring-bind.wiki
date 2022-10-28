@@ -16,7 +16,15 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 1. Create a new account at [https://issues.sonatype.org/](https://issues.sonatype.org/). **Important:** Make sure to use your work ibm.com email address. You will use those same credentials to publish the artifact at [https://oss.sonatype.org/](https://oss.sonatype.org/).
 1. Create a ticket to get access to the IBM Cloud Spring Bind OSSRH repository at https://issues.sonatype.org/secure/CreateIssue!default.jspa. Change the issue type to Task, write a summary like `Need access to ibm-cloud-spring-boot-service-bind`.
 1. Have someone who is listed as a developer in `pom.xml` under `<developers>` add a comment to the ticket you just created approving your access.
-1. Visit https://oss.sonatype.org/, click on your user ID at the top right, and click Profile. In the drop-down menu select User Token and click on Access User Token. Note the user token values which will be needed later.
+1. Visit https://oss.sonatype.org/, click on your user ID at the top right, and click Profile. In the drop-down menu select User Token and click on Access User Token.
+1. Modify the `~/.m2/settings.xml` file. If you don't have this file, go ahead and run `mvn clean install` on the IBM Cloud Spring Bind project to generate it. Add the following to the `<servers>` section, replacing with your Sonatype OSSRH user token values:
+    ```
+    <server>
+      <id>ossrh</id>
+      <username>tokenValueBeforeColon</username>
+      <password>tokenValueAfterColon</password>
+    </server>
+    ```
 
 ## GnuPG (GPG)
 1. Install the command-line GPG tool which is used to sign the jar. On a Mac with Homebrew, execute `brew install gnupg`. Or visit https://gnupg.org/download/ to download binary releases.
@@ -26,16 +34,8 @@ Clone the ibm-cloud-spring-bind code repository into a local directory.
 > If you have trouble sending the key to a server, you can follow [this solution](https://stackoverflow.com/a/73695966/5942829).
 
 > **Important:** Remember or write down the passphrase for your key in a secure place. You will need it when deploying artifacts to Sonatype.
-1. Modify the `~/.m2/settings.xml` file. If you don't have this file, go ahead and run `mvn clean install` on the IBM Cloud Spring Bind project to generate it. Add the following to the `<servers>` section, replacing with your Sonatype OSSRH user token values:
-    ```
-    <server>
-      <id>ossrh</id>
-      <username>tokenValueBeforeColon</username>
-      <password>tokenValueAfterColon</password>
-    </server>
-    ```
-1. In your terminal, execute `export GPG_TTY=$(tty)` to fix a known issue encountered when signing the jar.
-1. Execute `mvn verify -Dgpg.passphrase=<your_gpg_passphrase>` using the passphrase used with the `gpg --gen-key` command. If it succeeds, you are all set.
+3. In your terminal, execute `export GPG_TTY=$(tty)` to fix a known issue encountered when signing the jar.
+4. Execute `mvn verify -Dgpg.passphrase=<your_gpg_passphrase>` using the passphrase used with the `gpg --gen-key` command. If it succeeds, you are all set.
 
 # Steps
 1. Make sure you've followed the prerequisites (see above).
